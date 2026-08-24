@@ -1,0 +1,11 @@
+CloudFlow Billing FAQ
+
+CloudFlow subscriptions are available as monthly and annual plans.
+
+Users can upgrade or downgrade their subscription from Settings > Billing.
+
+Refund requests must be submitted within 14 days of the original payment.
+
+If a customer sees a duplicate charge, they should contact the billing team and provide their invoice ID.
+
+Billing invoices can be viewed from Settings > Billing > Invoices.

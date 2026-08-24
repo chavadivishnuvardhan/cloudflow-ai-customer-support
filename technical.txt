@@ -1,0 +1,11 @@
+CloudFlow Technical Support FAQ
+
+CloudFlow supports Google Chrome, Microsoft Edge, Mozilla Firefox, and Safari.
+
+If the CloudFlow dashboard is not loading, first refresh the page.
+
+If refreshing does not solve the problem, clear the browser cache and try again.
+
+If the problem continues, contact support and provide the error message and browser version.
+
+CloudFlow requires a stable internet connection for normal operation.

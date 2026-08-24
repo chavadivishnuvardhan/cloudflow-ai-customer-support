@@ -1,0 +1,13 @@
+CloudFlow Account Access FAQ
+
+If a user forgets their password, they can select "Forgot Password" on the CloudFlow login page.
+
+A password reset email normally arrives within 5 minutes.
+
+If the password reset email does not arrive, the user should check their spam or junk folder.
+
+If the reset email is still missing after checking the spam folder, the user should contact CloudFlow support.
+
+Users should never share their password with the support team.
+
+If a user cannot log in because their account is locked, they should contact CloudFlow support.
